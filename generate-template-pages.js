@@ -23,13 +23,6 @@ function getGoogleAnalyticsScript() {
 
 const TEMPLATES = [
   // RETAIL
-  {id:"walmart",name:"Walmart",cat:"retail",style:"thermal",color:"#0071CE",bg:"#EBF5FF",badge:"Retail",badgeColor:"#0071CE",desc:"Classic retail thermal receipt"},
-  {id:"target",name:"Target",cat:"retail",style:"thermal",color:"#CC0000",bg:"#FFF5F5",badge:"Retail",badgeColor:"#CC0000",desc:"Bullseye retail style receipt"},
-  {id:"costco",name:"Costco Wholesale",cat:"retail",style:"thermal",color:"#004F9E",bg:"#EFF6FF",badge:"Wholesale",badgeColor:"#004F9E",desc:"Wholesale club member receipt"},
-  {id:"bestbuy",name:"Best Buy",cat:"retail",style:"thermal",color:"#003087",bg:"#FFFBE0",badge:"Electronics",badgeColor:"#003087",desc:"Electronics store customer receipt"},
-  {id:"kroger",name:"Kroger Grocery",cat:"retail",style:"thermal",color:"#1B5E20",bg:"#F0FFF4",badge:"Grocery",badgeColor:"#1B5E20",desc:"Supermarket grocery itemized receipt"},
-  {id:"cvs",name:"CVS Pharmacy",cat:"retail",style:"thermal",color:"#CC0000",bg:"#FFF5F5",badge:"Pharmacy",badgeColor:"#CC0000",desc:"Drug store customer receipt with barcode"},
-  {id:"amazon",name:"Amazon Order",cat:"retail",style:"modern",color:"#FF9900",bg:"#FFFBF0",badge:"Online",badgeColor:"#FF9900",desc:"Online order confirmation receipt"},
   // RESTAURANT
   {id:"diner",name:"Classic Diner",cat:"restaurant",style:"thermal",color:"#B45309",bg:"#FFFBF0",badge:"Casual",badgeColor:"#B45309",desc:"American diner guest check"},
   {id:"fine_dining",name:"Fine Dining",cat:"restaurant",style:"elegant",color:"#1E293B",bg:"#F8FAFC",badge:"Fine Dining",badgeColor:"#1E293B",desc:"Upscale restaurant itemized bill"},
@@ -66,7 +59,7 @@ const TEMPLATES = [
 ];
 
 const CATEGORIES = [
-  { id: "retail", name: "Retail", emoji: "🛒", desc: "Walmart, Costco, CVS, Target and other supermarket and store receipt templates." },
+  { id: "retail", name: "Retail", emoji: "🛒", desc: "Supermarket, grocery and store receipt templates." },
   { id: "restaurant", name: "Restaurant", emoji: "🍽️", desc: "Cafe, Diner, Fine Dining, Bakery and fast food customer receipt templates." },
   { id: "services", name: "Services", emoji: "⚡", desc: "Freelancer, Consulting, Salon, Gym, Cleaning and plumbing services receipt templates." },
   { id: "healthcare", name: "Healthcare", emoji: "🏥", desc: "Medical Clinic, Pharmacy, Dental, Optician and physiotherapy session receipts." },
